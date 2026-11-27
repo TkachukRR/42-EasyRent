@@ -1,5 +1,7 @@
 # EasyRent
 
+![Preview](docs/preview.png)
+
 Responsive HTML/SCSS markup for EasyRent, a web service for quick and easy sports-equipment rental. The pages were built as ready-made markup for integration into the Blazor framework.
 
 **Live demo:** https://easyrent-service.netlify.app
