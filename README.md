@@ -1,18 +1,44 @@
 # EasyRent
 
-EasyRent is a project designed for convenient and fast rental of sports equipment.
+Responsive HTML/SCSS markup for EasyRent, a web service for quick and easy sports-equipment rental. The pages were built as ready-made markup for integration into the Blazor framework.
 
-## Description
+**Live demo:** https://easyrent-service.netlify.app
 
-The EasyRent project is a web application designed for renting sports equipment. This repository contains two HTML pages - `index.html` and `search.html`, which are prepared and provided for use in the Blazor framework.
+## Pages
 
-## Technologies
+| Page | Live | Contents |
+|---|---|---|
+| `index.html` | [Home](https://easyrent-service.netlify.app/) | Hero, popular sports, how it works, frequently searched, information |
+| `search.html` | [Search](https://easyrent-service.netlify.app/search.html) | Search form, side filter, search results, pop-up |
+| `product-page.html` | [Product](https://easyrent-service.netlify.app/product-page.html) | Product gallery, description, specification, ratings and opinions, more products |
+| `cart.html` | [Cart](https://easyrent-service.netlify.app/cart.html) | Cart, order summary |
+
+## Features
+
+- **Adaptive layout** with mobile (480px), tablet (768px) and desktop (1024px) breakpoints.
+- **Component-based SCSS.** One partial per UI block (`sass/components/`), one entry file per page (`sass/pages/`), and shared variables, breakpoints and helpers (`sass/utils/`).
+- **Plain HTML and CSS, no JavaScript.** Ready to drop into Blazor components.
+- **WebP images** and an SVG icon sprite (`images/icons.svg`).
+- **Compiled CSS** in regular and minified form, with source maps (`css/`).
+
+## Tech stack
 
 - HTML5
-- SCSS
-- Adaptive Web Design
+- SCSS (compiled to CSS)
+- Responsive / adaptive web design
 
-## Usage
+## Getting started
 
-1. Navigate to the [`index.html`](https://easyrent-service.netlify.app/) page for the main content.
-2. Navigate to the [`search.html`](https://easyrent-service.netlify.app/search.html) page for search results.
+No build tooling or package.json. Open `index.html` in a browser or serve the folder with any static server (the project was developed with VS Code Live Server on port 5502). To change the styles, edit `sass/` and compile it to `css/` with any Sass compiler.
+
+## Project structure
+
+```
+├── index.html, search.html, product-page.html, cart.html
+├── sass/
+│   ├── components/   # UI blocks (header, navigation, product card, popup, …)
+│   ├── pages/        # entry file per page
+│   └── utils/        # variables, breakpoints, scrollbar, helpers
+├── css/              # compiled CSS (+ .min.css and source maps)
+└── images/           # WebP images and SVG sprite
+```
