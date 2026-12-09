@@ -44,3 +44,7 @@ No build tooling or package.json. Serve the folder with any static server, for e
 ├── css/              # compiled CSS (+ .min.css and source maps)
 └── images/           # WebP images and SVG sprite
 ```
+
+## License
+
+[MIT](LICENSE)
