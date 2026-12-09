@@ -19,7 +19,7 @@ Responsive HTML/SCSS markup for EasyRent, a web service for quick and easy sport
 
 - **Adaptive layout** with mobile (480px), tablet (768px) and desktop (1024px) breakpoints.
 - **Component-based SCSS.** One partial per UI block (`sass/components/`), one entry file per page (`sass/pages/`), and shared variables, breakpoints and helpers (`sass/utils/`).
-- **Plain HTML and CSS, no JavaScript.** Ready to drop into Blazor components.
+- **HTML and SCSS with a few small inline scripts** (home slider, search pop-up) and a Leaflet map on the product page. Ready to drop into Blazor components.
 - **WebP images** and an SVG icon sprite (`images/icons.svg`).
 - **Compiled CSS** in regular and minified form, with source maps (`css/`).
 
@@ -31,7 +31,7 @@ Responsive HTML/SCSS markup for EasyRent, a web service for quick and easy sport
 
 ## Getting started
 
-No build tooling or package.json. Open `index.html` in a browser or serve the folder with any static server (the project was developed with VS Code Live Server on port 5502). To change the styles, edit `sass/` and compile it to `css/` with any Sass compiler.
+No build tooling or package.json. Serve the folder with any static server, for example `npx serve .` (asset paths start with `/`, so opening `index.html` directly from disk loads no styles). To change the styles, edit `sass/` and compile it to `css/` with any Sass compiler.
 
 ## Project structure
 
