@@ -169,7 +169,7 @@
 
             &::-webkit-meter-bar,
             &::-webkit-meter-optimum-value {
-              mask: url('./images/star.svg');
+              mask: url('../images/star.svg');
               mask-size: 1rem;
               mask-repeat: repeat-x;
             }
@@ -452,7 +452,7 @@
             }
 
             .def {
-              color: #d4d4d4;
+              color: #727272;
               text-align: center;
               font-weight: 400;
               line-height: 12px;
@@ -460,12 +460,12 @@
               min-width: 44px;
 
               &--1 {
-                color: #b6b6b6;
+                color: #727272;
                 font-size: 8px;
               }
 
               &--2 {
-                color: #858585;
+                color: #727272;
                 font-size: 10px;
               }
 
@@ -500,7 +500,7 @@
             line-height: 32px; /* 200% */
 
             border-radius: 8px;
-            background: #6f6dff;
+            background: #514eff;
             box-shadow: 0px 4px 16px 0px rgba(36, 36, 44, 0.2);
             padding: 8px 24px;
           }
@@ -599,7 +599,7 @@
   &__footer {
     .form-submit {
       border-radius: 8px;
-      background: #bab9c5;
+      background: #74728a;
 
       padding: 8px 24px;
       width: 100%;
@@ -613,7 +613,7 @@
     }
 
     .cart-link {
-      color: #bab9c5;
+      color: #74728a;
       font-size: 14px;
       font-weight: 400;
       line-height: 20px;
