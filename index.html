@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>EasyRent</title>
+    <meta name="description" content="EasyRent: wypożyczalnia sprzętu sportowego online. Znajdź sprzęt, zarezerwuj go i odbierz w wypożyczalni." />
+    <link rel="icon" href="/images/favicon.svg" type="image/svg+xml" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
@@ -26,7 +28,7 @@
         <a href="/index.html" class="logo">EasyRent</a>
         <ul class="navigation">
           <li class="navigation__item">
-            <a href="#" class="btn">
+            <a href="/cart.html" aria-label="Koszyk" class="btn">
               <svg class="icon" height="24" width="24">
                 <use xlink:href="images/icons.svg#icon-cart"></use>
               </svg>
@@ -81,7 +83,7 @@
             </label>
 
             <div class="wrapper">
-              <select class="select" name="location" required="required">
+              <select class="select" name="location" required="required" aria-label="Lokalizacja">
                 <option value="">Lokalizacja</option>
                 <option value="1">location 1</option>
                 <option value="2">location 2</option>
@@ -98,13 +100,13 @@
       </section>
 
       <section class="instruction container">
-        <h3 class="title">Zobacz jakie to proste</h3>
+        <h2 class="title">Zobacz jakie to proste</h2>
         <ul class="list">
           <li class="list__item card">
             <svg class="card__icon icon" height="56" width="56">
               <use xlink:href="images/icons.svg#icon-search"></use>
             </svg>
-            <h4 class="card__title">Odkryj i wybierz</h4>
+            <h3 class="card__title">Odkryj i wybierz</h3>
             <p class="card__text">
               Rozpocznij swoje poszukiwania, wybierając dogodną lokalizację
               naszej wypożyczalni, która jest najbliżej Ciebie i oferuje
@@ -116,7 +118,7 @@
             <svg class="card__icon icon" height="56" width="56">
               <use xlink:href="images/icons.svg#icon-calendar"></use>
             </svg>
-            <h4 class="card__title">Zarezerwuj i opłać</h4>
+            <h3 class="card__title">Zarezerwuj i opłać</h3>
             <p class="card__text">
               Gdy już wybrałeś swój sprzęt, czas na zarezerwowanie i opłacenie
               go. Dzięki prostemu procesowi rezerwacji i bezpiecznym opcjom
@@ -127,7 +129,7 @@
             <svg class="card__icon icon" height="56" width="56">
               <use xlink:href="images/icons.svg#icon-emotion"></use>
             </svg>
-            <h4 class="card__title">Odbierz z wypożyczalni</h4>
+            <h3 class="card__title">Odbierz z wypożyczalni</h3>
             <p class="card__text">
               Po potwierdzeniu rezerwacji, przyjdź do naszej lokalizacji, aby
               odebrać swój sprzęt. Nasz przyjazny personel będzie gotowy, aby
@@ -139,7 +141,7 @@
 
       <section class="frequently-typed section">
         <div class="container">
-          <h3 class="section__title">Najczęściej wpisywane</h3>
+          <h2 class="section__title">Najczęściej wpisywane</h2>
 
           <ul class="list scrollbar--hidden">
             <li class="list__item">
@@ -175,185 +177,185 @@
 
       <section class="popular-sports section">
         <div class="container">
-          <h3 class="section__title">Popularne sporty</h3>
+          <h2 class="section__title">Popularne sporty</h2>
         </div>
 
-        <ul class="slider scrollbar--hidden">
+        <ul class="slider scrollbar--hidden" tabindex="0" aria-label="Popularne sporty">
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-1.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-1.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-1.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-1.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-1.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-1.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
 
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-1.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
 
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-2.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
 
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-3.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Sporty zimowe</h4>
+            <h3 class="sport__name">Sporty zimowe</h3>
           </li>
 
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-4.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Siłownia</h4>
+            <h3 class="sport__name">Siłownia</h3>
           </li>
 
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-5.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
 
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-5.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-5.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-5.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-5.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-5.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
           <li class="slider__item sport">
             <img
               class="sport__img"
               src="/images/img-5.webp"
-              alt="Jeździectwo"
+              alt=""
               height="184"
               width="384"
             />
-            <h4 class="sport__name">Jeździectwo</h4>
+            <h3 class="sport__name">Jeździectwo</h3>
           </li>
         </ul>
       </section>
@@ -372,11 +374,11 @@
 
           <ul class="information__description">
             <li class="item">
-              <h4 class="title">Bezpieczeństwo</h4>
+              <h3 class="title">Bezpieczeństwo</h3>
               <p class="text">Transparentność, uczciwość i profesjonalizm.</p>
             </li>
             <li class="item">
-              <h4 class="title">Oferta</h4>
+              <h3 class="title">Oferta</h3>
               <p class="text">
                 Bogaty wybór sprzętu dla różnorodnych dyscyplin.
               </p>

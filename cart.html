@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>EasyRent - Cart</title>
+    <meta name="description" content="EasyRent: produkty w koszyku i podsumowanie zamówienia." />
+    <link rel="icon" href="/images/favicon.svg" type="image/svg+xml" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
@@ -26,7 +28,7 @@
         <a href="/index.html" class="logo">EasyRent</a>
         <ul class="navigation">
           <li class="navigation__item">
-            <a href="#" class="btn cart cart--active">
+            <a href="/cart.html" aria-label="Koszyk 3" class="btn cart cart--active">
               <svg class="icon" height="24" width="24">
                 <use xlink:href="images/icons.svg#icon-cart"></use>
               </svg>
@@ -48,7 +50,7 @@
             <li class="shop__item shop">
               <div class="shop__cart-header cart-header">
                 <div class="cart-header__side-left">
-                  <h3 class="shop__name">Orbisfera</h3>
+                  <h2 class="shop__name">Orbisfera</h2>
                   <p class="shop__order">(2)</p>
                 </div>
                 <div class="cart-header__side-right">
@@ -74,10 +76,10 @@
 
                   <div class="info">
                     <div class="info__header">
-                      <h3 class="info__title">Rower miejski 78</h3>
+                      <h2 class="info__title">Rower miejski 78</h2>
                       <ul class="control__list">
                         <li class="control__item">
-                          <button type="button">
+                          <button type="button" aria-label="Usuń">
                             <svg class="icon" height="12" width="12">
                               <use
                                 xlink:href="images/icons.svg#icon-product-delete"
@@ -86,7 +88,7 @@
                           </button>
                         </li>
                         <li class="control__item">
-                          <button type="button">
+                          <button type="button" aria-label="Edytuj">
                             <svg class="icon" height="12" width="12">
                               <use
                                 xlink:href="images/icons.svg#icon-product-edit"
@@ -124,10 +126,10 @@
 
                   <div class="info">
                     <div class="info__header">
-                      <h3 class="info__title">Rower miejski 12</h3>
+                      <h2 class="info__title">Rower miejski 12</h2>
                       <ul class="control__list">
                         <li class="control__item">
-                          <button type="button">
+                          <button type="button" aria-label="Usuń">
                             <svg class="icon" height="12" width="12">
                               <use
                                 xlink:href="images/icons.svg#icon-product-delete"
@@ -136,7 +138,7 @@
                           </button>
                         </li>
                         <li class="control__item">
-                          <button type="button">
+                          <button type="button" aria-label="Edytuj">
                             <svg class="icon" height="12" width="12">
                               <use
                                 xlink:href="images/icons.svg#icon-product-edit"
@@ -170,7 +172,7 @@
             <li class="shop__item shop">
               <div class="shop__cart-header cart-header">
                 <div class="cart-header__side-left">
-                  <h3 class="shop__name">Caspi</h3>
+                  <h2 class="shop__name">Caspi</h2>
                   <p class="shop__order">(1)</p>
                 </div>
                 <div class="cart-header__side-right">
@@ -196,10 +198,10 @@
 
                   <div class="info">
                     <div class="info__header">
-                      <h3 class="info__title">Rower miejski 12</h3>
+                      <h2 class="info__title">Rower miejski 12</h2>
                       <ul class="control__list">
                         <li class="control__item">
-                          <button type="button">
+                          <button type="button" aria-label="Usuń">
                             <svg class="icon" height="12" width="12">
                               <use
                                 xlink:href="images/icons.svg#icon-product-delete"
@@ -208,7 +210,7 @@
                           </button>
                         </li>
                         <li class="control__item">
-                          <button type="button">
+                          <button type="button" aria-label="Edytuj">
                             <svg class="icon" height="12" width="12">
                               <use
                                 xlink:href="images/icons.svg#icon-product-edit"
@@ -242,13 +244,13 @@
         </div>
         <aside class="side">
           <div class="summary">
-            <h3 class="summary__title">Podsumowanie zamówienia</h3>
+            <h2 class="summary__title">Podsumowanie zamówienia</h2>
             <ul class="summary__shops shop__list">
               <li class="shop__item shop">
-                <h4 class="shop__name">
+                <h3 class="shop__name">
                   Caspi <span class="shop__orders">(1)</span>
                   <span class="shop__total-price">740,00zł</span>
-                </h4>
+                </h3>
 
                 <ul class="product__list">
                   <li class="product__item">
@@ -266,10 +268,10 @@
                 </ul>
               </li>
               <li class="shop__item shop">
-                <h4 class="shop__name">
+                <h3 class="shop__name">
                   Orbisfera <span class="shop__orders">(2)</span>
                   <span class="shop__total-price">320,00zł</span>
-                </h4>
+                </h3>
 
                 <ul class="product__list">
                   <li class="product__item">

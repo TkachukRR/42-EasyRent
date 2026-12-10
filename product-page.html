@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>EasyRent - Product Page</title>
+    <meta name="description" content="EasyRent: karta produktu z galerią, opisem, opiniami klientów i formularzem rezerwacji." />
+    <link rel="icon" href="/images/favicon.svg" type="image/svg+xml" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
@@ -27,7 +29,7 @@
         <a href="/index.html" class="logo">EasyRent</a>
         <ul class="navigation">
           <li class="navigation__item">
-            <a href="#" class="btn cart">
+            <a href="/cart.html" aria-label="Koszyk 2" class="btn cart">
               <svg class="icon" height="24" width="24">
                 <use xlink:href="images/icons.svg#icon-cart"></use>
               </svg>
@@ -238,7 +240,7 @@
             <div class="order__main">
               <div class="order__product-form">
                 <div class="order__calendar">calendar</div>
-                <form action="" class="form">
+                <form action="" class="form" id="orderForm">
                   <div class="form__item quantity">
                     <label for="productSizeM" class="quantity__label"
                       >Rozmiar M</label
@@ -384,7 +386,7 @@
             </div>
 
             <div class="order__footer">
-              <button type="submit" class="form-submit">
+              <button type="submit" class="form-submit" form="orderForm">
                 Dodaj do koszyka
               </button>
             </div>
@@ -521,7 +523,7 @@
                   <div class="content-wrapper">
                     <div class="title title--more">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-cart"></use>
                         </svg>
@@ -570,7 +572,7 @@
                   <div class="content-wrapper">
                     <div class="title title--more">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-cart"></use>
                         </svg>
@@ -619,7 +621,7 @@
                   <div class="content-wrapper">
                     <div class="title title--more">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-cart"></use>
                         </svg>
@@ -668,7 +670,7 @@
                   <div class="content-wrapper">
                     <div class="title title--more">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-cart"></use>
                         </svg>
@@ -717,7 +719,7 @@
                   <div class="content-wrapper">
                     <div class="title title--more">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-cart"></use>
                         </svg>
@@ -766,7 +768,7 @@
                   <div class="content-wrapper">
                     <div class="title title--more">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-cart"></use>
                         </svg>
@@ -815,7 +817,7 @@
                   <div class="content-wrapper">
                     <div class="title title--more">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-cart"></use>
                         </svg>
@@ -871,7 +873,7 @@
                   <div class="content-wrapper">
                     <div class="title title--more">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-cart"></use>
                         </svg>
@@ -920,7 +922,7 @@
                   <div class="content-wrapper">
                     <div class="title title--more">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-cart"></use>
                         </svg>
@@ -969,7 +971,7 @@
                   <div class="content-wrapper">
                     <div class="title title--more">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-cart"></use>
                         </svg>
@@ -1018,7 +1020,7 @@
                   <div class="content-wrapper">
                     <div class="title title--more">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-cart"></use>
                         </svg>
@@ -1067,7 +1069,7 @@
                   <div class="content-wrapper">
                     <div class="title title--more">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-cart"></use>
                         </svg>
@@ -1116,7 +1118,7 @@
                   <div class="content-wrapper">
                     <div class="title title--more">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-cart"></use>
                         </svg>
@@ -1165,7 +1167,7 @@
                   <div class="content-wrapper">
                     <div class="title title--more">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-cart"></use>
                         </svg>
@@ -1245,10 +1247,16 @@
           '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       }).addTo(map);
 
-      var marker = L.marker([50.4501, 30.5234])
-        .addTo(map)
-        .bindPopup('Shop: Orbisfera.')
-        .openPopup();
+      // Leaflet renders the marker as role="button" without a name and points the
+      // popup close link at a missing "#close" anchor; give both proper targets.
+      map.on('popupopen', function (event) {
+        var closeButton = event.popup.getElement().querySelector('.leaflet-popup-close-button');
+        if (closeButton) closeButton.setAttribute('href', '#map');
+      });
+
+      var marker = L.marker([50.4501, 30.5234], { alt: 'Orbisfera' }).addTo(map);
+      marker.getElement().setAttribute('aria-label', 'Orbisfera');
+      marker.bindPopup('Shop: Orbisfera.').openPopup();
     </script>
   </body>
 </html>

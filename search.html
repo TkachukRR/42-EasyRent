@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>EasyRent</title>
+    <meta name="description" content="EasyRent: wyniki wyszukiwania sprzętu sportowego do wypożyczenia, z filtrami i sortowaniem." />
+    <link rel="icon" href="/images/favicon.svg" type="image/svg+xml" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
@@ -26,7 +28,7 @@
         <a href="/index.html" class="logo">EasyRent</a>
         <ul class="navigation">
           <li class="navigation__item">
-            <a href="#" class="btn">
+            <a href="/cart.html" aria-label="Koszyk" class="btn">
               <svg class="icon" height="24" width="24">
                 <use xlink:href="images/icons.svg#icon-cart"></use>
               </svg>
@@ -237,7 +239,7 @@
                 </label>
 
                 <div class="wrapper">
-                  <select class="select" name="location" required="required">
+                  <select class="select" name="location" required="required" aria-label="Lokalizacja">
                     <option value="">Lokalizacja</option>
                     <option value="1">location 1</option>
                     <option value="2">location 2</option>
@@ -280,7 +282,7 @@
                   <div class="content-wrapper">
                     <div class="title">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-heart"></use>
                         </svg>
@@ -360,7 +362,7 @@
                   <div class="content-wrapper">
                     <div class="title">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-heart"></use>
                         </svg>
@@ -440,7 +442,7 @@
                   <div class="content-wrapper">
                     <div class="title">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-heart"></use>
                         </svg>
@@ -520,7 +522,7 @@
                   <div class="content-wrapper">
                     <div class="title">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-heart"></use>
                         </svg>
@@ -600,7 +602,7 @@
                   <div class="content-wrapper">
                     <div class="title">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-heart"></use>
                         </svg>
@@ -680,7 +682,7 @@
                   <div class="content-wrapper">
                     <div class="title">
                       <h2 class="title__text">Rower Miejski</h2>
-                      <a href="#" class="title__btn btn">
+                      <a href="#" class="title__btn btn" aria-label="Dodaj do koszyka">
                         <svg class="icon" height="24" width="24">
                           <use xlink:href="images/icons.svg#icon-heart"></use>
                         </svg>
@@ -784,7 +786,7 @@
     <dialog class="popup">
       <div class="popup__header">
         <h2 class="title">Dodaj do koszyka</h2>
-        <button class="btn-close">
+        <button class="btn-close" aria-label="Zamknij">
           <svg class="icon" height="24" width="24">
             <use xlink:href="images/icons.svg#icon-close"></use>
           </svg>
@@ -804,6 +806,7 @@
 
         <form class="product" id="productForm" action="/submit">
           <fieldset class="general-info">
+            <legend class="visually-hidden">Produkt i wypożyczalnia</legend>
             <label class="name">
               Produkt
               <input
@@ -838,6 +841,7 @@
           </div>
 
           <fieldset class="date-picker">
+            <legend class="visually-hidden">Termin wypożyczenia</legend>
             <label for="dateStart" class="label">
               Data rozpoczęcia
               <span class="input">
@@ -1199,6 +1203,7 @@
 
           if (cell.getAttribute("data-time") < currentDayTime) {
             cell.className = "past";
+            cell.setAttribute("aria-disabled", "true");
           }
         });
       }
