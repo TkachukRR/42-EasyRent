@@ -1247,10 +1247,16 @@
           '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       }).addTo(map);
 
-      var marker = L.marker([50.4501, 30.5234])
-        .addTo(map)
-        .bindPopup('Shop: Orbisfera.')
-        .openPopup();
+      // Leaflet renders the marker as role="button" without a name and points the
+      // popup close link at a missing "#close" anchor; give both proper targets.
+      map.on('popupopen', function (event) {
+        var closeButton = event.popup.getElement().querySelector('.leaflet-popup-close-button');
+        if (closeButton) closeButton.setAttribute('href', '#map');
+      });
+
+      var marker = L.marker([50.4501, 30.5234], { alt: 'Orbisfera' }).addTo(map);
+      marker.getElement().setAttribute('aria-label', 'Orbisfera');
+      marker.bindPopup('Shop: Orbisfera.').openPopup();
     </script>
   </body>
 </html>
