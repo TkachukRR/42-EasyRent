@@ -421,12 +421,13 @@
     </footer>
 
     <script>
-      const middleIndex = Math.floor(
-        document.querySelectorAll(".slider__item").length / 2
-      );
-      document
-        .querySelectorAll(".slider__item")
-        [middleIndex].scrollIntoView({ inline: "center" });
+      // Centre the middle card inside the slider only. scrollIntoView() also
+      // scrolled the whole page down to the slider on load.
+      const slider = document.querySelector(".slider");
+      const items = slider.querySelectorAll(".slider__item");
+      const middle = items[Math.floor(items.length / 2)];
+      slider.scrollLeft =
+        middle.offsetLeft - slider.offsetLeft - (slider.clientWidth - middle.clientWidth) / 2;
     </script>
   </body>
 </html>
