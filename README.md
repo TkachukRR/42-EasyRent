@@ -22,6 +22,20 @@ Responsive HTML/SCSS markup for EasyRent, a web service for quick and easy sport
 - **HTML and SCSS with a few small inline scripts** (home slider, search pop-up) and a Leaflet map on the product page. Ready to drop into Blazor components.
 - **WebP images** and an SVG icon sprite (`images/icons.svg`).
 - **Compiled CSS** in regular and minified form, with source maps (`css/`).
+- **Accessible:** WCAG 2.2 AA contrast, Polish `lang`, headings in order, names for icon-only buttons and links, labelled form controls. Lighthouse accessibility and SEO are 1.00 on all four pages, and pa11y finds no errors.
+
+## Problems and solutions
+
+The markup was written in 2024. In December 2026 it was audited with Lighthouse and pa11y (WCAG 2.2 AA), and these problems were fixed:
+
+| Problem | Solution |
+|---|---|
+| Lighthouse accessibility 0.78–0.91: light text on the accent buttons (3.44:1), grey footer links (4.11:1), pale hero statistics (2.17:1), a grey pop-up button (1.94:1) and more. | Every failing colour was moved along its own hue only as far as 4.5:1 ([ADR 0002](docs/adr/0002-minimal-contrast-fixes.md)). Accessibility 1.00 on all pages. |
+| The pages were marked `lang="en"` although the text is Polish; no meta descriptions; every page requested a missing `favicon.ico`. | `lang="pl"`, a description per page, an SVG favicon. SEO 0.90–0.91 → 1.00. |
+| Headings jumped from h1 to h3 and h4; icon-only links and buttons (cart, close, edit, delete) had no name; the location select and the pop-up fieldsets had no label. | Headings in order with the same visual size (checked with pixel diffs), `aria-label`s and visually hidden legends. |
+| The rating stars in the search pop-up never showed: the mask pointed at `css/images/star.svg`, which does not exist. | The path is `../images/star.svg`. |
+| Recompiling `sass/` with the current Dart Sass does not reproduce the committed `css/` (rule order and some selectors differ). | The compiled CSS is patched together with the SCSS instead of being regenerated, so the pages look exactly as before apart from the colours ([ADR 0001](docs/adr/0001-patch-compiled-css.md)). |
+| No checks at all. | `quality.yml`: gitleaks, Lighthouse and pa11y on all four pages for every pull request. |
 
 ## Tech stack
 
@@ -31,7 +45,17 @@ Responsive HTML/SCSS markup for EasyRent, a web service for quick and easy sport
 
 ## Getting started
 
-No build tooling or package.json. Serve the folder with any static server, for example `npx serve .` (asset paths start with `/`, so opening `index.html` directly from disk loads no styles). To change the styles, edit `sass/` and compile it to `css/` with any Sass compiler.
+No build tooling or package.json. Serve the folder with any static server, for example `npx serve .` or `python3 -m http.server 8080` (asset paths start with `/`, so opening `index.html` directly from disk loads no styles). To change the styles, edit `sass/` and compile it to `css/` with any Sass compiler.
+
+## Quality checks
+
+`.github/workflows/quality.yml` runs on every pull request and push to `main`:
+
+- gitleaks secret scan;
+- Lighthouse CI, 3 runs per page (`.lighthouserc.json`): accessibility at least 0.95, best practices and SEO at least 0.9;
+- pa11y-ci, WCAG 2.2 AA with axe and HTML_CodeSniffer (`.pa11yci.cjs`).
+
+Run them locally with `npx @lhci/cli@0.16.1 autorun` and, with the folder served on port 8080, `npx pa11y-ci@5.0.0 --config .pa11yci.cjs`.
 
 ## Project structure
 
@@ -44,6 +68,11 @@ No build tooling or package.json. Serve the folder with any static server, for e
 ├── css/              # compiled CSS (+ .min.css and source maps)
 └── images/           # WebP images and SVG sprite
 ```
+
+## Architecture decisions
+
+- [0001 Patch the compiled CSS instead of recompiling](docs/adr/0001-patch-compiled-css.md)
+- [0002 Minimal contrast fixes along the same hue](docs/adr/0002-minimal-contrast-fixes.md)
 
 ## License
 
